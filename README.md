@@ -85,3 +85,7 @@ revenue coming.
 
 The store in Rochester and New York bring in a lot more revenue throughout all years with double the transaction count, but has similar average sales as other stores. There can be further investigation into these two stores to find out what contributes to the higher volume of sales and if it can 
 be done at other locations.
+
+## Link to Recorded Presentation
+
+https://drive.google.com/file/d/1NCZJV1TdRA3NGJFxSf5SMlT-g5MuNpq4/view?usp=sharing
